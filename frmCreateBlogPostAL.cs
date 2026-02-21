@@ -1,0 +1,117 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Drawing.Imaging;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using TickVibe;
+using TickVibeLib;
+
+namespace TicketingTool
+{
+    public partial class frmCreateBlogPostAL : Form
+    {
+        public frmCreateBlogPostAL()
+        {
+            InitializeComponent();
+        }
+
+       
+        private void frmCreateBlogPostAL_Load(object sender, EventArgs e)
+        {
+            clsTeamLeader obj = new clsTeamLeader();
+            DataTable dt = obj.ShowCategoriesAL();
+            cmbbxCategory.DisplayMember = "CategoryName";
+            cmbbxCategory.ValueMember = "CategoryId";
+            cmbbxCategory.DataSource = dt;
+
+            clsTeamLeader objs = new clsTeamLeader();
+            DataTable dti = objs.showAuthorAL();
+            cmbbxAuthorname.DisplayMember = "AuthorName";
+            cmbbxAuthorname.ValueMember = "AuthorId";
+            cmbbxAuthorname.DataSource = dti;
+
+        }
+
+
+        private void btnPublish_Click(object sender, EventArgs e)
+        {
+            
+          
+            string Blogtitle = txttitlename.Text;
+            string Content = richTxtContent.Text;
+            string BlogPdfPath = btnSelectFiles.Text;
+
+
+           
+            int categoryid = Convert.ToInt32(cmbbxCategory.SelectedValue);
+            int authorid = Convert.ToInt32(cmbbxAuthorname.SelectedValue);
+
+            clsTeamLeader obj = new clsTeamLeader();
+           // obj.CreateBlogAL(Blogtitle,categoryid,authorid,Content,BlogPdfPath );
+
+            MessageBox.Show("Add Blog Successfully!");
+        
+
+
+        }
+
+        private void btnSaveasDraft_Click(object sender, EventArgs e)
+        {
+            frmKnowledgeBaseBlogAL objw = new frmKnowledgeBaseBlogAL();
+
+            objw.Show();
+
+
+
+        }
+
+        private void btnPreview_Click(object sender, EventArgs e)
+        {
+            frmKnowledgeBaseBlogAL objw = new frmKnowledgeBaseBlogAL();
+
+            objw.Show();
+        }
+
+        private void btnCancel_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void btnSelectFiles_Click(object sender, EventArgs e)
+        {
+            
+
+            OpenFileDialog openFileDialog1 = new OpenFileDialog();
+            openFileDialog1.Title = "Select File";
+            openFileDialog1.InitialDirectory = @"C:\\";   // or @"C:\"
+            openFileDialog1.Filter = "All files (*.*)|*.*|Text File (*.txt)|*.txt";
+            openFileDialog1.FilterIndex = 1;
+            openFileDialog1.ShowDialog();
+
+            if (openFileDialog1.FileName != "")
+            {
+                btnSelectFiles.Text = openFileDialog1.FileName;
+            }
+            else
+            {
+                btnSelectFiles.Text = "";
+            }
+
+
+
+        }
+
+
+        private void pbcPuls_Click(object sender, EventArgs e)
+        {
+            frmAddAuthorAL obj = new frmAddAuthorAL();
+            obj.Show();
+
+        }
+    }
+}

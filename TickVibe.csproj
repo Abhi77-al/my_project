@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{80B42086-47F7-4D9D-B079-007F534AB2DC}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TickVibe</RootNamespace>
+    <AssemblyName>TickVibe</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Siticone.UI">
+      <HintPath>..\..\..\Siticone.UI\Siticone.UI\Siticone.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmAddAuthorAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddAuthorAL.Designer.cs">
+      <DependentUpon>frmAddAuthorAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBlogAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBlogAL.Designer.cs">
+      <DependentUpon>frmBlogAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBlogPageAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBlogPageAL.Designer.cs">
+      <DependentUpon>frmBlogPageAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCreateBlogPostAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCreateBlogPostAL.Designer.cs">
+      <DependentUpon>frmCreateBlogPostAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCreateBlogPostAL1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCreateBlogPostAL1.Designer.cs">
+      <DependentUpon>frmCreateBlogPostAL1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEditBlogPostAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEditBlogPostAL.Designer.cs">
+      <DependentUpon>frmEditBlogPostAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKnowledgeBaseBlogAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKnowledgeBaseBlogAL.Designer.cs">
+      <DependentUpon>frmKnowledgeBaseBlogAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmNotificationAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmNotificationAL.Designer.cs">
+      <DependentUpon>frmNotificationAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUserControlBloginfoAL.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frmUserControlBloginfoAL.Designer.cs">
+      <DependentUpon>frmUserControlBloginfoAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmAddAuthorAL.resx">
+      <DependentUpon>frmAddAuthorAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBlogAL.resx">
+      <DependentUpon>frmBlogAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBlogPageAL.resx">
+      <DependentUpon>frmBlogPageAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCreateBlogPostAL.resx">
+      <DependentUpon>frmCreateBlogPostAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCreateBlogPostAL1.resx">
+      <DependentUpon>frmCreateBlogPostAL1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEditBlogPostAL.resx">
+      <DependentUpon>frmEditBlogPostAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKnowledgeBaseBlogAL.resx">
+      <DependentUpon>frmKnowledgeBaseBlogAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmNotificationAL.resx">
+      <DependentUpon>frmNotificationAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUserControlBloginfoAL.resx">
+      <DependentUpon>frmUserControlBloginfoAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TickVibeLib\TickVibeLib.csproj">
+      <Project>{6782137c-68da-493e-b933-d9cd8035387e}</Project>
+      <Name>TickVibeLib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Content\doc\" />
+    <Folder Include="Content\img\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\icon\accept.png" />
+    <Content Include="Content\icon\add agent.png" />
+    <Content Include="Content\icon\agent.png" />
+    <Content Include="Content\icon\assign.png" />
+    <Content Include="Content\icon\attach-document.png" />
+    <Content Include="Content\icon\calendar.png" />
+    <Content Include="Content\icon\clear.png" />
+    <Content Include="Content\icon\close.png" />
+    <Content Include="Content\icon\confirm password.png" />
+    <Content Include="Content\icon\csv.png" />
+    <Content Include="Content\icon\dashboard.png" />
+    <Content Include="Content\icon\delete.png" />
+    <Content Include="Content\icon\edit.png" />
+    <Content Include="Content\icon\employee %282%29.png" />
+    <Content Include="Content\icon\employee.png" />
+    <Content Include="Content\icon\excel.png" />
+    <Content Include="Content\icon\filter.png" />
+    <Content Include="Content\icon\gallary.png" />
+    <Content Include="Content\icon\graphical view.png" />
+    <Content Include="Content\icon\hide.png" />
+    <Content Include="Content\icon\location.png" />
+    <Content Include="Content\icon\logout.png" />
+    <Content Include="Content\icon\mail.png" />
+    <Content Include="Content\icon\member management.png" />
+    <Content Include="Content\icon\notification.png" />
+    <Content Include="Content\icon\onhold.png" />
+    <Content Include="Content\icon\padlock.png" />
+    <Content Include="Content\icon\pdf.png" />
+    <Content Include="Content\icon\profile logo.png" />
+    <Content Include="Content\icon\Query Chat.png" />
+    <Content Include="Content\icon\refresh.png" />
+    <Content Include="Content\icon\reject.png" />
+    <Content Include="Content\icon\report.png" />
+    <Content Include="Content\icon\reset password top icon.png" />
+    <Content Include="Content\icon\search.png" />
+    <Content Include="Content\icon\send.png" />
+    <Content Include="Content\icon\settings.png" />
+    <Content Include="Content\icon\show.png" />
+    <Content Include="Content\icon\smile.png" />
+    <Content Include="Content\icon\star.png" />
+    <Content Include="Content\icon\submit.png" />
+    <Content Include="Content\icon\tabular view.png" />
+    <Content Include="Content\icon\ticket %282%29.png" />
+    <Content Include="Content\icon\ticket.png" />
+    <Content Include="Content\icon\update.png" />
+    <Content Include="Content\icon\view.png" />
+    <None Include="Resources\trash.png" />
+    <None Include="Resources\delete1.png" />
+    <None Include="Resources\delete.png" />
+    <None Include="Resources\edit.png" />
+    <None Include="Resources\notification1.png" />
+    <None Include="Resources\notification.png" />
+    <None Include="Resources\clipboard.png" />
+    <None Include="Resources\list.png" />
+    <None Include="Resources\image.png" />
+    <None Include="Resources\link1.png" />
+    <None Include="Resources\link.png" />
+    <None Include="Resources\italic.png" />
+    <None Include="Resources\bold.png" />
+    <None Include="Resources\add agent.png" />
+    <None Include="Resources\search.png" />
+    <None Include="Resources\star.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
